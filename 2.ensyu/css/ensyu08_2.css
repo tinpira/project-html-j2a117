@@ -1,0 +1,24 @@
+section{text-align: center;}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.flex-item {
+  background-color: #990000;
+  color: white;
+  margin: 0 1em 1em;
+}
+
+.items1 {flex-grow: 1;}
+.items2 {flex-grow: 2;}
+.items3 {flex-grow: 3;}
+.items4 {flex-grow: 4;}
+
+@media screen and (max-width:780px) {
+  .flex-container{
+    flex-direction: column-reverse;
+  }
+}
